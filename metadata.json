@@ -1,0 +1,6 @@
+{
+  "name": "Santa's Gift Council",
+  "description": "Enter Santa's Magical Workshop: three distinct AI-powered elves propose personalized gifts, debate around a candlelit Christmas table, and Santa crowns the winning gift.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
